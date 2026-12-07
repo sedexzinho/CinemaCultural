@@ -8,7 +8,7 @@ Organizar um catálogo de filmes em uma aplicação desktop e reunir os comentá
 
 ## Time de desenvolvedores
 
-Identificação de exibição pendente de confirmação.
+Kawan Pereira Santana
 
 ## Tecnologias
 
