@@ -1,0 +1,3 @@
+url=jdbc:mysql://localhost:3306/cinemacultural?connectTimeout=3000&socketTimeout=5000
+user=cinema_app
+password=
